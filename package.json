@@ -48,7 +48,9 @@
     "prettier": "2.5.1"
   },
   "resolutions": {
-    "tar": "^8.0.0"
+    "@babel/traverse": "^7.23.2",
+    "tar": "^8.0.0",
+    "websocket-driver": "^0.8.3"
   },
   "lint-staged": {
     "*.{js,css,md}": "prettier --write"
