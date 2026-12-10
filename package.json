@@ -47,6 +47,9 @@
     "lint-staged": ">=10",
     "prettier": "2.5.1"
   },
+  "resolutions": {
+    "tar": "^8.0.0"
+  },
   "lint-staged": {
     "*.{js,css,md}": "prettier --write"
   }
