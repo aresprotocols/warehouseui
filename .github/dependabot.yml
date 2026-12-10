@@ -1,0 +1,57 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "09:00"
+      timezone: "Asia/Shanghai"
+    # 关键：限制同时开启的 PR 数，避免一次推送 lock 变化就把积压全部开出来
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore(deps)"
+      include: "scope"
+    labels:
+      - "dependencies"
+    groups:
+      # @babel 全家一起升，避免一次开十几个 PR
+      babel:
+        patterns:
+          - "@babel/*"
+        update-types:
+          - "minor"
+          - "patch"
+      # 构建工具链
+      build-tooling:
+        patterns:
+          - "react-scripts"
+          - "webpack*"
+          - "eslint*"
+          - "postcss*"
+          - "browserslist"
+          - "autoprefixer"
+          - "terser"
+        update-types:
+          - "minor"
+          - "patch"
+      # 运行时依赖单独成组，方便优先审查
+      runtime:
+        patterns:
+          - "react"
+          - "react-dom"
+          - "react-router*"
+          - "antd"
+          - "bizcharts"
+          - "moment"
+          - "lodash"
+        update-types:
+          - "minor"
+          - "patch"
+      # 其余包的 minor + patch 统一合到一个 PR
+      minor-and-patch:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
