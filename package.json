@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@testing-library/jest-dom": "^5.11.4",
+    "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^11.1.0",
     "@testing-library/user-event": "^12.1.10",
     "antd": "^4.17.3",
-    "bizcharts": "^4.1.15",
-    "js-md5": "^0.7.3",
+    "bizcharts": "^4.1.23",
+    "js-md5": "^0.11.0",
     "react": "^17.0.2",
     "react-dom": "^17.0.2",
     "react-router-dom": "^6.0.2",
@@ -27,6 +27,11 @@
       "react-app",
       "react-app/jest",
       "prettier"
+    ]
+  },
+  "jest": {
+    "transformIgnorePatterns": [
+      "[/\\\\]node_modules[/\\\\](?!(bizcharts|@antv|d3-[^/\\\\]+|internmap|delaunator|robust-predicates)[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$"
     ]
   },
   "browserslist": {
