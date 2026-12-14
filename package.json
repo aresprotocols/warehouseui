@@ -11,7 +11,7 @@
     "js-md5": "^0.11.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.30.6",
+    "react-router-dom": "^7.18.3",
     "react-scripts": "5.0.1",
     "web-vitals": "^1.0.1"
   },
@@ -30,6 +30,9 @@
     ]
   },
   "jest": {
+    "moduleNameMapper": {
+      "^react-router/dom$": "<rootDir>/node_modules/react-router/dist/development/dom-export.js"
+    },
     "transformIgnorePatterns": [
       "[/\\\\]node_modules[/\\\\](?!(bizcharts|@antv|d3-[^/\\\\]+|internmap|delaunator|robust-predicates)[/\\\\]).+\\.(js|jsx|mjs|cjs|ts|tsx)$"
     ]
