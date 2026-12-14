@@ -70,6 +70,7 @@
     "@babel/plugin-transform-modules-systemjs": "^7.29.18",
     "@babel/runtime": "^7.29.17",
     "@babel/traverse": "^7.23.2",
+    "**/@antv/g-base": "0.5.16",
     "browserslist": "^4.29.6",
     "compression": "^1.8.2",
     "cross-spawn": "^7.1.1",
